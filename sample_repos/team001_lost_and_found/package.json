@@ -1,0 +1,8 @@
+{
+  "name": "campusfind-lost-and-found",
+  "version": "1.0.0",
+  "description": "Campus Lost and Found Management System",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

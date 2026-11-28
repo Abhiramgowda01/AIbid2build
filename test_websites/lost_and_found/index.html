@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusFind — Lost and Found Management System</title>
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --accent: #1d4ed8; --border: #cbd5e1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    header { background: #0f172a; color: #ffffff; padding: 16px 24px; }
+    header nav { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto; flex-wrap: wrap; gap: 12px; }
+    header a { color: #e2e8f0; text-decoration: none; margin-left: 16px; font-weight: 500; }
+    main { max-width: 1100px; margin: 24px auto; padding: 0 16px; display: grid; gap: 24px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    section.card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+    h1 { margin: 0; font-size: 1.5rem; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: #1e293b; }
+    label { display: block; font-weight: 600; margin-top: 10px; font-size: 0.9rem; }
+    input, select, textarea { width: 100%; padding: 8px 10px; margin-top: 4px; border: 1px solid #94a3b8; border-radius: 6px; font-size: 0.95rem; }
+    button { margin-top: 14px; background: var(--accent); color: #ffffff; border: none; padding: 10px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+    .toolbar { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+    .toolbar input, .toolbar select { flex: 1 1 200px; margin-top: 0; }
+    .item-card { border: 1px solid var(--border); border-radius: 8px; padding: 12px; margin-bottom: 10px; background: #f8fafc; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
+    .badge-lost { background: #fee2e2; color: #991b1b; }
+    .badge-found { background: #dcfce7; color: #166534; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary navigation">
+      <h1>CampusFind — Lost &amp; Found</h1>
+      <div>
+        <a href="#report-section">Report Item</a>
+        <a href="#listings-section">Browse</a>
+        <a href="#details-section">Details</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div id="report-section" class="grid-2">
+      <section class="card">
+        <h2>Report Lost Item</h2>
+        <form data-testid="lost-item-form" id="lost-form">
+          <label for="lost-title">Item Name</label>
+          <input id="lost-title" type="text" placeholder="e.g. Blue Water Bottle" required>
+          <label for="lost-category">Category</label>
+          <select id="lost-category">
+            <option value="electronics">Electronics</option>
+            <option value="accessories">Accessories</option>
+            <option value="documents">Documents</option>
+          </select>
+          <label for="lost-location">Last Seen Location</label>
+          <input id="lost-location" type="text" placeholder="Main Library, 2nd Floor" required>
+          <button type="submit">Submit Lost Report</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Report Found Item</h2>
+        <form data-testid="found-item-form" id="found-form">
+          <label for="found-title">Item Name</label>
+          <input id="found-title" type="text" placeholder="e.g. Student ID Card" required>
+          <label for="found-category">Category</label>
+          <select id="found-category">
+            <option value="electronics">Electronics</option>
+            <option value="accessories">Accessories</option>
+            <option value="documents">Documents</option>
+          </select>
+          <label for="found-location">Found Location</label>
+          <input id="found-location" type="text" placeholder="Engineering Block Cafeteria" required>
+          <button type="submit">Submit Found Report</button>
+        </form>
+      </section>
+    </div>
+
+    <section id="listings-section" class="card">
+      <h2>Browse Lost &amp; Found Listings</h2>
+      <div class="toolbar">
+        <label for="item-search" style="position:absolute;left:-9999px;">Search items</label>
+        <input id="item-search" data-testid="item-search" type="search" placeholder="Search items by keyword or location...">
+        <label for="category-filter" style="position:absolute;left:-9999px;">Filter by category</label>
+        <select id="category-filter" data-testid="category-filter">
+          <option value="all">All Categories</option>
+          <option value="electronics">Electronics</option>
+          <option value="accessories">Accessories</option>
+          <option value="documents">Documents</option>
+        </select>
+      </div>
+      <div data-testid="item-listings" id="item-listings">
+        <article class="item-card" data-category="electronics">
+          <span class="badge badge-lost">LOST</span>
+          <h3>Silver USB-C Hub</h3>
+          <p>Last seen near Lecture Hall B at 10:30 AM.</p>
+          <button type="button" onclick="showDetails('Silver USB-C Hub', 'Lost near Lecture Hall B at 10:30 AM. Contact campus security desk.')">View Details</button>
+        </article>
+        <article class="item-card" data-category="documents">
+          <span class="badge badge-found">FOUND</span>
+          <h3>Campus Library Card</h3>
+          <p>Found at Student Center reception desk.</p>
+          <button type="button" onclick="showDetails('Campus Library Card', 'Found at Student Center reception desk. Bring ID to claim.')">View Details</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="details-section" class="card" data-testid="item-details">
+      <h2>Item Details</h2>
+      <h3 id="detail-title">Silver USB-C Hub</h3>
+      <p id="detail-body">Last seen near Lecture Hall B at 10:30 AM. Contact campus security desk to report or claim.</p>
+    </section>
+  </main>
+
+  <script>
+    function showDetails(title, body) {
+      document.getElementById("detail-title").textContent = title;
+      document.getElementById("detail-body").textContent = body;
+    }
+
+    document.getElementById("lost-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const title = document.getElementById("lost-title").value.trim();
+      const loc = document.getElementById("lost-location").value.trim();
+      if (title) showDetails(title + " (Lost)", "Reported lost at: " + loc);
+    });
+
+    document.getElementById("found-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const title = document.getElementById("found-title").value.trim();
+      const loc = document.getElementById("found-location").value.trim();
+      if (title) showDetails(title + " (Found)", "Reported found at: " + loc);
+    });
+
+    function filterItems() {
+      const q = document.getElementById("item-search").value.toLowerCase();
+      const cat = document.getElementById("category-filter").value;
+      document.querySelectorAll("#item-listings .item-card").forEach(function (card) {
+        const text = card.textContent.toLowerCase();
+        const cardCat = card.getAttribute("data-category");
+        const match = text.includes(q) && (cat === "all" || cardCat === cat);
+        card.style.display = match ? "block" : "none";
+      });
+    }
+
+    document.getElementById("item-search").addEventListener("input", filterItems);
+    document.getElementById("category-filter").addEventListener("change", filterItems);
+  </script>
+</body>
+</html>

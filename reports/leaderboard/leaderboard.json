@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-11-27T16:04:12.823142+00:00",
+  "ranked": [
+    {
+      "rank": 1,
+      "eval_id": "TEAM001_lost_and_found",
+      "team_id": "TEAM001",
+      "problem_id": "lost_and_found",
+      "level": "easy",
+      "final_score": 19.39,
+      "app_score": 17.39,
+      "unspent_bonus": 2,
+      "penalty": 0.0,
+      "scores_breakdown": {
+        "design_approach": 13.39,
+        "functionality": 0.0,
+        "topic_specific": 0.0,
+        "innovation": 0.0,
+        "code_readme": 4.0
+      },
+      "overall_status": "partial"
+    },
+    {
+      "rank": 2,
+      "eval_id": "TEAM003_lost_and_found",
+      "team_id": "TEAM003",
+      "problem_id": "lost_and_found",
+      "level": "easy",
+      "final_score": 18.39,
+      "app_score": 17.39,
+      "unspent_bonus": 1,
+      "penalty": 0.0,
+      "scores_breakdown": {
+        "design_approach": 13.39,
+        "functionality": 0.0,
+        "topic_specific": 0.0,
+        "innovation": 0.0,
+        "code_readme": 4.0
+      },
+      "overall_status": "partial"
+    },
+    {
+      "rank": 3,
+      "eval_id": "TEAM002_lost_and_found",
+      "team_id": "TEAM002",
+      "problem_id": "lost_and_found",
+      "level": "hard",
+      "final_score": 12.43,
+      "app_score": 12.43,
+      "unspent_bonus": 0,
+      "penalty": 0.0,
+      "scores_breakdown": {
+        "design_approach": 9.23,
+        "functionality": 0.0,
+        "topic_specific": 0.0,
+        "innovation": 0.0,
+        "code_readme": 3.2
+      },
+      "overall_status": "partial"
+    }
+  ],
+  "unranked": []
+}

@@ -1,0 +1,729 @@
+{
+  "eval_id": "TEAM001_lost_and_found",
+  "submission": {
+    "team_id": "TEAM001",
+    "level": "easy",
+    "problem_id": "lost_and_found",
+    "repo_url": "sample_repos/team001_lost_and_found",
+    "site_url": "http://127.0.0.1:8010/test_websites/lost_and_found/index.html",
+    "submitted_at": "2026-12-01T09:00:00Z",
+    "unspent_points": 10
+  },
+  "input_key": "{\"level\": \"easy\", \"problem_id\": \"lost_and_found\", \"repo_url\": \"sample_repos/team001_lost_and_found\", \"site_url\": \"http://127.0.0.1:8010/test_websites/lost_and_found/index.html\"}",
+  "started_at": "2026-11-27T16:23:18.156022+00:00",
+  "stages": {
+    "repo_analysis": {
+      "status": "success",
+      "result": {
+        "status": "success",
+        "repository_url": "sample_repos/team001_lost_and_found",
+        "local_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\sample_repos\\team001_lost_and_found",
+        "source_analysis": {
+          "project_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\sample_repos\\team001_lost_and_found",
+          "detected_files": [
+            "package.json",
+            "README.md"
+          ],
+          "technologies": [
+            "JavaScript / Node.js"
+          ],
+          "dependencies": [],
+          "scripts": [
+            "start: npx serve ."
+          ],
+          "errors": [],
+          "readme_preview": "# CampusFind \u2014 Lost & Found Management System\n\n## Problem Statement\nStudents frequently lose personal items (ID cards, chargers, water bottles) across campus buildings with no centralized way to report, search, or claim them.\n\n## Solution\nCampusFind provides a lightweight web application where students can report lost or found items, browse live listings, filter by category or keyword, and inspect item claim details.\n\n## Features\n- Report Lost Item form with category and last-seen location\n- Report Found Item form with pickup desk information\n- Live item listings with lost/found status badges\n- Real-time keyword search and category filtering\n- Item detail view for verification and claiming\n\n## Tech Stack\n- HTML5, CSS3, Vanilla JavaScript\n- Responsive CSS Grid layout for desktop and mobile\n\n## Setup & Usage\nOpen `index.html` in any modern browser or serve via `python -m http.server 8000`.\n"
+        },
+        "code_inspection": {
+          "status": "success",
+          "project_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\sample_repos\\team001_lost_and_found",
+          "files_inspected": [
+            "src\\app.js"
+          ],
+          "files_skipped": [],
+          "total_files_inspected": 1,
+          "source_code": [
+            {
+              "file": "src\\app.js",
+              "content": "// CampusFind Lost & Found filtering and detail helpers\nexport function filterListings(items, query, category) {\n  const normalizedQuery = (query || \"\").trim().toLowerCase();\n  return items.filter((item) => {\n    const matchesText =\n      item.title.toLowerCase().includes(normalizedQuery) ||\n      item.location.toLowerCase().includes(normalizedQuery);\n    const matchesCategory = category === \"all\" || item.category === category;\n    return matchesText && matchesCategory;\n  });\n}\n\nexport function createReportPayload(type, title, category, location) {\n  if (!title || !location) {\n    throw new Error(\"Title and location are required.\");\n  }\n  return {\n    type,\n    title: title.trim(),\n    category,\n    location: location.trim(),\n    createdAt: new Date().toISOString(),\n  };\n}\n",
+              "truncated": false
+            }
+          ],
+          "errors": [],
+          "total_characters_read": 784
+        },
+        "readme_evaluation": {
+          "problem_understanding": {
+            "score": 7,
+            "reason": "The problem is clearly stated as students losing items with no centralized reporting system. However, it lacks context on scale, frequency, or specific pain points (e.g., time wasted, emotional distress, campus-wide impact).",
+            "evidence": "Problem Statement: 'Students frequently lose personal items... no centralized way to report, search, or claim them.'"
+          },
+          "solution_clarity": {
+            "score": 8,
+            "reason": "The solution is described as a lightweight web app with clear user actions (report, browse, filter, claim). The description is concise and matches the features listed. However, it doesn\u2019t explain how the system prevents duplicate reports or handles claims.",
+            "evidence": "Solution: 'CampusFind provides a lightweight web application where students can report lost or found items, browse live listings, filter by category or keyword, and inspect item claim details.'"
+          },
+          "feature_specificity": {
+            "score": 8,
+            "reason": "Features are clearly enumerated with specific user actions (e.g., 'Report Lost Item form with category and last-seen location'). Each feature is distinct and actionable. No vague or overlapping descriptions.",
+            "evidence": "Features: 'Report Lost Item form with category and last-seen location', 'Report Found Item form with pickup desk information', etc."
+          },
+          "technical_feasibility": {
+            "score": 9,
+            "reason": "The tech stack (HTML5, CSS3, Vanilla JS) is standard and feasible for a lightweight web app. Responsive Grid layout is a common and practical approach. The setup instructions are minimal and realistic for a static site.",
+            "evidence": "Tech Stack: 'HTML5, CSS3, Vanilla JavaScript', 'Responsive CSS Grid layout for desktop and mobile'. Setup: 'Open index.html... or serve via python -m http.server 8000.'"
+          },
+          "innovation": {
+            "score": 4,
+            "reason": "The solution is a straightforward web-based item reporting system with no novel architecture or unique user experience. While the idea is practical, it lacks any distinctive or original approach beyond basic CRUD functionality.",
+            "evidence": "No mention of novel features, AI, gamification, blockchain, or unique UI/UX. The solution is described as 'lightweight' and 'live listings' \u2014 common patterns."
+          },
+          "missing_information": [
+            "No mention of user authentication or security measures (e.g., preventing fake reports).",
+            "No details on how claims are resolved or verified (e.g., admin review, photo upload, timestamp).",
+            "No mention of data persistence (e.g., local storage vs. server).",
+            "No description of scalability or user roles (e.g., student, admin).",
+            "No mention of how duplicate reports are handled or how users are notified of claims."
+          ],
+          "overall_summary": "The README presents a clear, feasible, and well-structured project description with specific features and a realistic tech stack. However, it lacks critical implementation details and does not claim any original or innovative approach beyond a standard web form system. The problem statement is adequate but could be more contextual. Missing information about security, persistence, and user roles reduces credibility for a full evaluation.",
+          "status": "success",
+          "source_file": "README"
+        }
+      }
+    },
+    "ai_judge": {
+      "status": "success",
+      "result": {
+        "status": "success",
+        "runs": [
+          {
+            "run": 1,
+            "status": "success",
+            "understanding_feasibility": 8,
+            "ui_look": 6,
+            "innovation": 5,
+            "reasoning": {
+              "understanding_feasibility": "The project clearly defines a problem and implements core features with a functional JavaScript backend, though code is incomplete and lacks full implementation details.",
+              "ui_look": "The UI is basic and functional with minimal styling, lacking polish or advanced visual hierarchy, though responsive layout is mentioned.",
+              "innovation": "The solution is functional but not novel; it\u2019s a standard lost-and-found system with no unique or creative design or technical approach."
+            }
+          },
+          {
+            "run": 2,
+            "status": "success",
+            "understanding_feasibility": 8,
+            "ui_look": 6,
+            "innovation": 5,
+            "reasoning": {
+              "understanding_feasibility": "The project clearly defines a problem and implements core features with a functional JavaScript backend, though code is incomplete and lacks full implementation details.",
+              "ui_look": "The UI is basic and functional with minimal styling, lacking polish or advanced visual hierarchy, though responsive layout is mentioned.",
+              "innovation": "The solution is functional but not novel; it\u2019s a standard lost-and-found system with no unique or creative design or technical approach."
+            }
+          },
+          {
+            "run": 3,
+            "status": "success",
+            "understanding_feasibility": 8,
+            "ui_look": 6,
+            "innovation": 5,
+            "reasoning": {
+              "understanding_feasibility": "The project clearly defines a problem and implements core features with a functional JavaScript backend, though code is incomplete and lacks full implementation details.",
+              "ui_look": "The UI is basic and functional with minimal styling, lacking polish or advanced visual hierarchy, though responsive layout is mentioned.",
+              "innovation": "The solution is functional but not novel; it\u2019s a standard lost-and-found system with no unique or creative design or technical approach."
+            }
+          }
+        ],
+        "medians": {
+          "understanding_feasibility": 8.0,
+          "ui_look": 6.0,
+          "innovation": 5.0
+        }
+      }
+    },
+    "security": {
+      "status": "success",
+      "result": {
+        "status": "success",
+        "security_status": "success",
+        "security_score_40": 40.0,
+        "tools_used": [
+          "regex_scan"
+        ],
+        "findings": {
+          "secrets": [],
+          "dangerous_patterns": [],
+          "sensitive_files": []
+        },
+        "external_tools": {
+          "gitleaks": null,
+          "semgrep": null
+        },
+        "summary": {
+          "secrets_found": 0,
+          "dangerous_patterns_found": 0,
+          "sensitive_files_found": 0
+        }
+      }
+    },
+    "website": {
+      "status": "success",
+      "result": {
+        "status": "success",
+        "url": "http://127.0.0.1:8010/test_websites/lost_and_found/index.html",
+        "desktop": {
+          "page_loaded": true,
+          "http_response": 200,
+          "page_title": "CampusFind \u2014 Lost and Found Management System",
+          "content_length": 662,
+          "load_time_ms": 3511
+        },
+        "mobile": {
+          "page_loaded": true,
+          "http_response": 200,
+          "load_time_ms": 1252,
+          "content_length": 662,
+          "horizontal_overflow": false,
+          "document_width": 390,
+          "viewport_width": 390
+        },
+        "javascript_errors": [],
+        "screenshots": {
+          "desktop": "C:\\Users\\HP\\Desktop\\bid2build-ai\\reports_fixed\\screenshots\\TEAM001_lost_and_found\\desktop.png",
+          "mobile": "C:\\Users\\HP\\Desktop\\bid2build-ai\\reports_fixed\\screenshots\\TEAM001_lost_and_found\\mobile.png"
+        },
+        "interactions": {
+          "status": "success",
+          "link_count": 3,
+          "internal_link_count": 3,
+          "external_link_count": 0,
+          "button_count": 4,
+          "usable_button_count": 4,
+          "form_count": 2,
+          "valid_form_count": 0,
+          "links": [
+            {
+              "text": "Report Item",
+              "href": "#report-section",
+              "target": null
+            },
+            {
+              "text": "Browse",
+              "href": "#listings-section",
+              "target": null
+            },
+            {
+              "text": "Details",
+              "href": "#details-section",
+              "target": null
+            }
+          ],
+          "buttons": [
+            {
+              "text": "Submit Lost Report",
+              "type": "submit",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "text": "Submit Found Report",
+              "type": "submit",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "text": "View Details",
+              "type": "button",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "text": "View Details",
+              "type": "button",
+              "disabled": false,
+              "visible": true
+            }
+          ],
+          "forms": [
+            {
+              "action": "",
+              "method": "GET",
+              "fields": [
+                {
+                  "name": "",
+                  "type": "text",
+                  "required": true,
+                  "disabled": false
+                },
+                {
+                  "name": "",
+                  "type": "select-one",
+                  "required": false,
+                  "disabled": false
+                },
+                {
+                  "name": "",
+                  "type": "text",
+                  "required": true,
+                  "disabled": false
+                },
+                {
+                  "name": "",
+                  "type": "submit",
+                  "required": null,
+                  "disabled": false
+                }
+              ],
+              "valid": false
+            },
+            {
+              "action": "",
+              "method": "GET",
+              "fields": [
+                {
+                  "name": "",
+                  "type": "text",
+                  "required": true,
+                  "disabled": false
+                },
+                {
+                  "name": "",
+                  "type": "select-one",
+                  "required": false,
+                  "disabled": false
+                },
+                {
+                  "name": "",
+                  "type": "text",
+                  "required": true,
+                  "disabled": false
+                },
+                {
+                  "name": "",
+                  "type": "submit",
+                  "required": null,
+                  "disabled": false
+                }
+              ],
+              "valid": false
+            }
+          ],
+          "note": "Readiness inspection only. No buttons clicked and no forms submitted."
+        },
+        "interaction_tests": {
+          "status": "skipped",
+          "reason": "Not the approved local demo website."
+        },
+        "tests": {
+          "desktop_loaded": true,
+          "mobile_loaded": true,
+          "mobile_horizontal_overflow": false,
+          "javascript_error_count": 0
+        }
+      }
+    },
+    "ui": {
+      "status": "success",
+      "result": {
+        "status": "success",
+        "dimensions_passed": 5,
+        "total_dimensions": 5,
+        "checks": {
+          "typography": {
+            "font_family": "system-ui, -apple-system, sans-serif",
+            "font_size_px": 16,
+            "line_height": "24px",
+            "heading_tags_present": [
+              "h1",
+              "h2",
+              "h3"
+            ],
+            "readable_font_size": true,
+            "heading_hierarchy": true,
+            "passed": true
+          },
+          "color_contrast": {
+            "background_color": "rgb(248, 250, 252)",
+            "text_color": "rgb(15, 23, 42)",
+            "contrast_ratio": 17.06,
+            "wcag_aa_passed": true,
+            "note": "WCAG AA compliant",
+            "passed": true
+          },
+          "responsive": {
+            "viewport_meta": "width=device-width, initial-scale=1.0",
+            "horizontal_overflow": false,
+            "has_media_queries": false,
+            "passed": true
+          },
+          "navigation": {
+            "nav_elements": 1,
+            "total_images": 0,
+            "images_with_alt": 0,
+            "unlabeled_interactive_elements": 0,
+            "has_skip_link": false,
+            "all_images_have_alt": true,
+            "passed": true
+          },
+          "consistency": {
+            "uses_bootstrap": false,
+            "uses_tailwind": false,
+            "uses_bulma": false,
+            "uses_foundation": false,
+            "uses_css_framework": false,
+            "distinct_font_families": 2,
+            "consistent_typography": true,
+            "passed": true
+          }
+        }
+      }
+    },
+    "lighthouse": {
+      "status": "success",
+      "result": {
+        "status": "success",
+        "url": "http://127.0.0.1:8010/test_websites/lost_and_found/index.html",
+        "fetch_time": "2026-11-27T16:37:07.403Z",
+        "lighthouse_version": "13.6.0",
+        "scores": {
+          "performance": 81,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 90
+        },
+        "failed_audits": [
+          {
+            "id": "errors-in-console",
+            "title": "Browser errors were logged to the console",
+            "score": 0,
+            "display_value": ""
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "score": 0,
+            "display_value": "2.5\u00a0s"
+          },
+          {
+            "id": "meta-description",
+            "title": "Document does not have a meta description",
+            "score": 0,
+            "display_value": ""
+          },
+          {
+            "id": "bf-cache",
+            "title": "Page prevented back/forward cache restoration",
+            "score": 0,
+            "display_value": "1 failure reason"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 16,
+            "display_value": "410\u00a0ms"
+          },
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "score": 35,
+            "display_value": "830\u00a0ms"
+          },
+          {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "score": 50,
+            "display_value": "Est savings of 5\u00a0KiB"
+          }
+        ]
+      }
+    },
+    "topic": {
+      "status": "success",
+      "result": {
+        "status": "success",
+        "topic": "Lost and Found Management System",
+        "maximum_marks": 15,
+        "total_features": 5,
+        "features_found": 5,
+        "features_missing": 0,
+        "topic_score": 15.0,
+        "feature_results": [
+          {
+            "feature_id": "report_lost",
+            "feature_name": "Report Lost Item",
+            "found": true,
+            "tests_passed": 1,
+            "tests_failed": 0,
+            "evidence": [
+              {
+                "name": "Lost item reporting form is visible",
+                "action": "expect_visible",
+                "passed": true,
+                "evidence": {
+                  "visible": true
+                }
+              }
+            ]
+          },
+          {
+            "feature_id": "report_found",
+            "feature_name": "Report Found Item",
+            "found": true,
+            "tests_passed": 1,
+            "tests_failed": 0,
+            "evidence": [
+              {
+                "name": "Found item reporting form is visible",
+                "action": "expect_visible",
+                "passed": true,
+                "evidence": {
+                  "visible": true
+                }
+              }
+            ]
+          },
+          {
+            "feature_id": "browse_items",
+            "feature_name": "Browse Listings",
+            "found": true,
+            "tests_passed": 1,
+            "tests_failed": 0,
+            "evidence": [
+              {
+                "name": "Item listings are visible",
+                "action": "expect_visible",
+                "passed": true,
+                "evidence": {
+                  "visible": true
+                }
+              }
+            ]
+          },
+          {
+            "feature_id": "search_filter",
+            "feature_name": "Search and Filter Items",
+            "found": true,
+            "tests_passed": 2,
+            "tests_failed": 0,
+            "evidence": [
+              {
+                "name": "Search input is visible",
+                "action": "expect_visible",
+                "passed": true,
+                "evidence": {
+                  "visible": true
+                }
+              },
+              {
+                "name": "Category filter is visible",
+                "action": "expect_visible",
+                "passed": true,
+                "evidence": {
+                  "visible": true
+                }
+              }
+            ]
+          },
+          {
+            "feature_id": "item_details",
+            "feature_name": "View Item Details",
+            "found": true,
+            "tests_passed": 1,
+            "tests_failed": 0,
+            "evidence": [
+              {
+                "name": "Item details section is visible",
+                "action": "expect_visible",
+                "passed": true,
+                "evidence": {
+                  "visible": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "visual": {
+      "status": "success",
+      "result": {
+        "visual_hierarchy": {
+          "score": 8,
+          "reason": "The layout clearly separates reporting sections from browsing listings, with distinct headings and visual grouping. However, the 'Browse Lost & Found Listings' section is visually less prominent than the reporting forms, which may not be intentional but is a common design pattern."
+        },
+        "color_harmony": {
+          "score": 9,
+          "reason": "The dark blue header and light gray card backgrounds create a clean, professional contrast. The blue buttons provide a consistent call-to-action color. The use of 'LOST' and 'FOUND' tags adds subtle visual differentiation without clashing."
+        },
+        "typography": {
+          "score": 7,
+          "reason": "Headings are clearly larger than body text, establishing a basic hierarchy. However, the font size for the 'Item Name' placeholder text is small and may be difficult to read against the input field background, reducing overall readability."
+        },
+        "spacing_alignment": {
+          "score": 8,
+          "reason": "Elements are generally well-aligned with consistent margins and padding. The cards are spaced appropriately, creating a clean, organized layout. Minor inconsistencies exist in the spacing between the 'Browse' section and the 'Item Details' section."
+        },
+        "responsive_consistency": {
+          "score": 10,
+          "reason": "The two screenshots are identical, indicating no visual difference between desktop and mobile views. This suggests the design is either not responsive or is presented in a non-responsive mode, which is not a design flaw but a presentation choice."
+        },
+        "strengths": [
+          "Clean, organized layout with clear section separation"
+        ],
+        "improvements": [
+          "Increase font size for placeholder text in input fields"
+        ],
+        "total_score": 42,
+        "maximum_score": 50,
+        "average_score": 8.4,
+        "status": "success"
+      }
+    }
+  },
+  "overall_status": "success",
+  "scores": {
+    "status": "complete",
+    "eligible_for_ranking": true,
+    "missing_components": [],
+    "partial_scores": {
+      "design_approach": {
+        "score": 21.65,
+        "max_marks": 25.0,
+        "weighted_percentage": 86.6,
+        "components": {
+          "understanding_0_10": 8.0,
+          "ui_0_10": 8.4,
+          "lighthouse_avg_0_100": 98.0
+        }
+      },
+      "functionality": {
+        "score": 40.0,
+        "max_marks": 40.0,
+        "tests_passed": 4,
+        "total_tests": 4
+      },
+      "topic_specific": {
+        "score": 15.0,
+        "max_marks": 15.0,
+        "features_found": 5,
+        "total_features": 5
+      },
+      "innovation": {
+        "score": 5.0,
+        "max_marks": 10.0,
+        "ai_innovation_0_10": 5.0,
+        "dolos_copy_flagged": false
+      },
+      "code_readme": {
+        "score": 7.68,
+        "max_marks": 10.0,
+        "raw_total_100": 76.8,
+        "components": {
+          "readme_sections": 28.8,
+          "project_structure": 8.0,
+          "security": 40.0
+        }
+      }
+    },
+    "app_score": {
+      "status": "success",
+      "level": "easy",
+      "total_app_score": 89.33,
+      "maximum_app_score": 100,
+      "breakdown": {
+        "design_approach": {
+          "score": 21.65,
+          "max_marks": 25.0,
+          "weighted_percentage": 86.6,
+          "components": {
+            "understanding_0_10": 8.0,
+            "ui_0_10": 8.4,
+            "lighthouse_avg_0_100": 98.0
+          }
+        },
+        "functionality": {
+          "score": 40.0,
+          "max_marks": 40.0,
+          "tests_passed": 4,
+          "total_tests": 4
+        },
+        "topic_specific": {
+          "score": 15.0,
+          "max_marks": 15.0,
+          "features_found": 5,
+          "total_features": 5
+        },
+        "innovation": {
+          "score": 5.0,
+          "max_marks": 10.0,
+          "ai_innovation_0_10": 5.0,
+          "dolos_copy_flagged": false
+        },
+        "code_readme": {
+          "score": 7.68,
+          "max_marks": 10.0,
+          "raw_total_100": 76.8,
+          "components": {
+            "readme_sections": 28.8,
+            "project_structure": 8.0,
+            "security": 40.0
+          }
+        }
+      }
+    },
+    "final_score": {
+      "status": "success",
+      "best_app_score": 89.33,
+      "unspent_points": 10,
+      "unspent_bonus": 2,
+      "penalty": 0.0,
+      "final_score": 91.33
+    },
+    "evidence": {
+      "ui_score_source": "visual_evaluator",
+      "ui": [
+        "visual_ui_score: 42/50 -> 8.4/10"
+      ],
+      "lighthouse": [
+        "lighthouse_accessibility: 100.0",
+        "lighthouse_best_practices: 96.0"
+      ],
+      "ai_judge": [
+        "understanding_feasibility_median: 8.0/10",
+        "innovation_median: 5.0/10"
+      ],
+      "functionality": [
+        "functionality: 4/4 website checks passed"
+      ],
+      "topic_specific": [
+        "features_found: 5/5"
+      ],
+      "readme": [
+        "readme_score: avg 7.2/10 -> 28.8/40"
+      ],
+      "project_structure": [
+        "project_structure: 2 detected files, 0 errors -> 8.0/20"
+      ],
+      "security": [
+        "security_score_40: 40.0/40"
+      ]
+    },
+    "inputs": {
+      "level": "easy",
+      "understanding_score": 8.0,
+      "ui_score": 8.4,
+      "lighthouse_accessibility": 100.0,
+      "lighthouse_best_practices": 96.0,
+      "ai_innovation_score": 5.0,
+      "features_found": 5,
+      "tests_passed": 4,
+      "total_tests": 4,
+      "readme_sections_score": 28.8,
+      "project_structure_score": 8.0,
+      "security_score": 40.0,
+      "dolos_copy_flagged": false,
+      "unspent_points": 10,
+      "penalty": 0.0
+    }
+  },
+  "completed_at": "2026-11-27T17:53:56.831100+00:00"
+}

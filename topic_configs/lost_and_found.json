@@ -1,0 +1,66 @@
+{
+  "topic": "Lost and Found Management System",
+  "total_features": 5,
+  "features": [
+    {
+      "id": "report_lost",
+      "name": "Report Lost Item",
+      "tests": [
+        {
+          "name": "Lost item reporting form is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='lost-item-form']"
+        }
+      ]
+    },
+    {
+      "id": "report_found",
+      "name": "Report Found Item",
+      "tests": [
+        {
+          "name": "Found item reporting form is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='found-item-form']"
+        }
+      ]
+    },
+    {
+      "id": "browse_items",
+      "name": "Browse Listings",
+      "tests": [
+        {
+          "name": "Item listings are visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='item-listings']"
+        }
+      ]
+    },
+    {
+      "id": "search_filter",
+      "name": "Search and Filter Items",
+      "tests": [
+        {
+          "name": "Search input is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='item-search']"
+        },
+        {
+          "name": "Category filter is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='category-filter']"
+        }
+      ]
+    },
+    {
+      "id": "item_details",
+      "name": "View Item Details",
+      "tests": [
+        {
+          "name": "Item details section is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='item-details']"
+        }
+      ]
+    }
+  ]
+}

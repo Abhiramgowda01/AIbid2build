@@ -1,0 +1,4 @@
+team_id,level,problem_id,repo_url,site_url,submitted_at,unspent_points
+TEAM001,easy,lost_and_found,sample_repos/team001_lost_and_found,http://127.0.0.1:8010/test_websites/lost_and_found/index.html,2026-12-01T09:00:00Z,10
+TEAM002,hard,lost_and_found,sample_repos/team002_lost_and_found,http://127.0.0.1:8010/test_websites/lost_and_found/index.html,2026-12-01T09:15:00Z,0
+TEAM003,easy,lost_and_found,sample_repos/team003_no_readme,http://127.0.0.1:8010/test_websites/lost_and_found/index.html,2026-12-01T09:30:00Z,5

@@ -1,0 +1,62 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Byte-compiled
+*.pyc
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Environment variables / secrets
+.env
+.env.*
+*.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Node modules (Dolos)
+node_modules/
+
+# Lighthouse temp output
+lighthouse_tmp/
+*.report.json
+*.report.html
+
+# Runtime workspace — downloaded submissions, cloned repos (regenerated at runtime)
+workspace/downloaded_submissions/
+workspace/demo_submission/
+
+# Large batch report output (team reports kept, checkpoint files excluded)
+reports_fixed/*.json.bak
+reports_fixed/checkpoint_*.json
+
+# Temporary files
+*.tmp
+*.bak

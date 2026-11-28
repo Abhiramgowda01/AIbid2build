@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bid2Build AI - Test Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f3f4f6;
+            color: #222;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            padding: 15px;
+            background: #1e293b;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        input {
+            display: block;
+            width: 100%;
+            max-width: 350px;
+            padding: 10px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 18px;
+            margin: 8px 5px 8px 0;
+            cursor: pointer;
+        }
+
+        #success-message {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="https://example.com" target="_blank">External Link</a>
+    </nav>
+
+    <section id="home">
+        <h1>Bid2Build AI Test Website</h1>
+        <p>This website is designed to test automated judging functionality.</p>
+    </section>
+
+    <section id="features">
+        <h2>Interactive Button Test</h2>
+
+        <p id="status-text">Waiting for button click...</p>
+
+        <button id="working-button" onclick="
+            document.getElementById('status-text').innerText =
+            'Button clicked successfully!';
+        ">
+            Working Button
+        </button>
+
+        <button id="broken-button" onclick="
+            throw new Error('Deliberate test failure');
+        ">
+            Broken Button
+        </button>
+
+        <button id="disabled-button" disabled>
+            Disabled Button
+        </button>
+    </section>
+
+    <section id="registration">
+        <h2>Registration Form Test</h2>
+
+        <form id="registration-form">
+            <label for="name">Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="email">Email</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p id="success-message"></p>
+    </section>
+
+    <script>
+        document.getElementById("registration-form")
+            .addEventListener("submit", function(event) {
+                event.preventDefault();
+
+                document.getElementById("success-message").innerText =
+                    "Registration successful!";
+            });
+    </script>
+
+</body>
+</html>

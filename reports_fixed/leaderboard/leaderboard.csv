@@ -1,0 +1,4 @@
+rank,team_id,problem_id,level,final_score,app_score,unspent_bonus,penalty,design_approach,functionality,topic_specific,innovation,code_readme,overall_status
+1,TEAM001,lost_and_found,easy,91.33,89.33,2,0.0,21.65,40.0,15.0,5.0,7.68,success
+2,TEAM002,lost_and_found,hard,87.22,87.22,0,0.0,11.7,60.0,10.0,2.0,3.52,success
+3,TEAM003,lost_and_found,easy,75.9,74.9,1,0.0,15.5,40.0,15.0,0.0,4.4,success

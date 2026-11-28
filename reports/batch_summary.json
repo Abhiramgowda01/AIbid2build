@@ -1,0 +1,1817 @@
+{
+  "status": "complete",
+  "csv_path": "input/submissions.csv",
+  "total_valid": 3,
+  "total_invalid": 0,
+  "success": 0,
+  "partial": 3,
+  "failed": 0,
+  "plagiarism": {
+    "status": "unavailable",
+    "tool": "dolos",
+    "flags": {},
+    "unavailable_reason": "No downloaded repositories available for plagiarism comparison."
+  },
+  "results": [
+    {
+      "eval_id": "TEAM001_lost_and_found",
+      "submission": {
+        "team_id": "TEAM001",
+        "level": "easy",
+        "problem_id": "lost_and_found",
+        "repo_url": "https://github.com/octocat/Hello-World",
+        "site_url": "http://127.0.0.1:8000/index.html",
+        "submitted_at": "2026-12-01T09:00:00Z",
+        "unspent_points": 10
+      },
+      "input_key": "{\"level\": \"easy\", \"problem_id\": \"lost_and_found\", \"repo_url\": \"https://github.com/octocat/Hello-World\", \"site_url\": \"http://127.0.0.1:8000/index.html\"}",
+      "started_at": "2026-11-27T15:49:08.191415+00:00",
+      "stages": {
+        "repo_analysis": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "repository_url": "https://github.com/octocat/Hello-World",
+            "local_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\workspace\\downloaded_submissions\\octocat_Hello-World\\source",
+            "source_analysis": {
+              "project_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\workspace\\downloaded_submissions\\octocat_Hello-World\\source",
+              "detected_files": [],
+              "technologies": [],
+              "dependencies": [],
+              "scripts": [],
+              "errors": []
+            },
+            "code_inspection": {
+              "status": "success",
+              "project_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\workspace\\downloaded_submissions\\octocat_Hello-World\\source",
+              "files_inspected": [],
+              "files_skipped": [],
+              "total_files_inspected": 0,
+              "source_code": [],
+              "errors": [],
+              "total_characters_read": 0
+            },
+            "readme_evaluation": {
+              "status": "error",
+              "message": "README file not found."
+            }
+          }
+        },
+        "website": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "url": "http://127.0.0.1:8000/index.html",
+            "desktop": {
+              "page_loaded": true,
+              "http_response": 200,
+              "page_title": "Bid2Build AI - Test Website",
+              "content_length": 263,
+              "load_time_ms": 157
+            },
+            "mobile": {
+              "page_loaded": true,
+              "http_response": 200,
+              "load_time_ms": 81,
+              "content_length": 263,
+              "horizontal_overflow": false,
+              "document_width": 390,
+              "viewport_width": 390
+            },
+            "javascript_errors": [],
+            "screenshots": {
+              "desktop": "C:\\Users\\HP\\Desktop\\bid2build-ai\\reports\\screenshots\\TEAM001_lost_and_found\\desktop.png",
+              "mobile": "C:\\Users\\HP\\Desktop\\bid2build-ai\\reports\\screenshots\\TEAM001_lost_and_found\\mobile.png"
+            },
+            "interactions": {
+              "status": "success",
+              "link_count": 3,
+              "internal_link_count": 2,
+              "external_link_count": 1,
+              "button_count": 4,
+              "usable_button_count": 3,
+              "form_count": 1,
+              "valid_form_count": 0,
+              "links": [
+                {
+                  "text": "Home",
+                  "href": "#home",
+                  "target": null
+                },
+                {
+                  "text": "Features",
+                  "href": "#features",
+                  "target": null
+                },
+                {
+                  "text": "External Link",
+                  "href": "https://example.com",
+                  "target": "_blank"
+                }
+              ],
+              "buttons": [
+                {
+                  "text": "Working Button",
+                  "type": "button",
+                  "disabled": false,
+                  "visible": true
+                },
+                {
+                  "text": "Broken Button",
+                  "type": "button",
+                  "disabled": false,
+                  "visible": true
+                },
+                {
+                  "text": "Disabled Button",
+                  "type": "button",
+                  "disabled": true,
+                  "visible": true
+                },
+                {
+                  "text": "Register",
+                  "type": "submit",
+                  "disabled": false,
+                  "visible": true
+                }
+              ],
+              "forms": [
+                {
+                  "action": "",
+                  "method": "GET",
+                  "fields": [
+                    {
+                      "name": "name",
+                      "type": "text",
+                      "required": true,
+                      "disabled": false
+                    },
+                    {
+                      "name": "email",
+                      "type": "email",
+                      "required": true,
+                      "disabled": false
+                    },
+                    {
+                      "name": "",
+                      "type": "submit",
+                      "required": null,
+                      "disabled": false
+                    }
+                  ],
+                  "valid": false
+                }
+              ],
+              "note": "Readiness inspection only. No buttons clicked and no forms submitted."
+            },
+            "interaction_tests": {
+              "status": "skipped",
+              "reason": "Not the approved local demo website."
+            },
+            "tests": {
+              "desktop_loaded": true,
+              "mobile_loaded": true,
+              "mobile_horizontal_overflow": false,
+              "javascript_error_count": 0
+            }
+          }
+        },
+        "ui": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "dimensions_passed": 5,
+            "total_dimensions": 5,
+            "checks": {
+              "typography": {
+                "font_family": "Arial, sans-serif",
+                "font_size_px": 16,
+                "line_height": "normal",
+                "heading_tags_present": [
+                  "h1",
+                  "h2"
+                ],
+                "readable_font_size": true,
+                "heading_hierarchy": true,
+                "passed": true
+              },
+              "color_contrast": {
+                "background_color": "rgb(243, 244, 246)",
+                "text_color": "rgb(34, 34, 34)",
+                "contrast_ratio": 14.46,
+                "wcag_aa_passed": true,
+                "note": "WCAG AA compliant",
+                "passed": true
+              },
+              "responsive": {
+                "viewport_meta": "width=device-width, initial-scale=1.0",
+                "horizontal_overflow": false,
+                "has_media_queries": false,
+                "passed": true
+              },
+              "navigation": {
+                "nav_elements": 1,
+                "total_images": 0,
+                "images_with_alt": 0,
+                "unlabeled_interactive_elements": 0,
+                "has_skip_link": false,
+                "all_images_have_alt": true,
+                "passed": true
+              },
+              "consistency": {
+                "uses_bootstrap": false,
+                "uses_tailwind": false,
+                "uses_bulma": false,
+                "uses_foundation": false,
+                "uses_css_framework": false,
+                "distinct_font_families": 2,
+                "consistent_typography": true,
+                "passed": true
+              }
+            }
+          }
+        },
+        "lighthouse": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "url": "http://127.0.0.1:8000/index.html",
+            "fetch_time": "2026-11-27T15:49:20.017Z",
+            "lighthouse_version": "13.6.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 97,
+              "best_practices": 96,
+              "seo": 90
+            },
+            "failed_audits": [
+              {
+                "id": "errors-in-console",
+                "title": "Browser errors were logged to the console",
+                "score": 0,
+                "display_value": ""
+              },
+              {
+                "id": "landmark-one-main",
+                "title": "Document does not have a main landmark.",
+                "score": 0,
+                "display_value": ""
+              },
+              {
+                "id": "meta-description",
+                "title": "Document does not have a meta description",
+                "score": 0,
+                "display_value": ""
+              },
+              {
+                "id": "document-latency-insight",
+                "title": "Document request latency",
+                "score": 50,
+                "display_value": "Est savings of 2\u00a0KiB"
+              }
+            ]
+          }
+        },
+        "topic": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "topic": "Lost and Found Management System",
+            "maximum_marks": 15,
+            "total_features": 5,
+            "features_found": 0,
+            "features_missing": 5,
+            "topic_score": 0.0,
+            "feature_results": [
+              {
+                "feature_id": "report_lost",
+                "feature_name": "Report Lost Item",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Lost item reporting form is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "report_found",
+                "feature_name": "Report Found Item",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Found item reporting form is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "browse_items",
+                "feature_name": "Browse Listings",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Item listings are visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "search_filter",
+                "feature_name": "Search and Filter Items",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 2,
+                "evidence": [
+                  {
+                    "name": "Search input is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  },
+                  {
+                    "name": "Category filter is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "item_details",
+                "feature_name": "View Item Details",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Item details section is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "visual": {
+          "status": "success",
+          "result": {
+            "visual_hierarchy": {
+              "score": 8,
+              "reason": "The site uses clear section headers (e.g., 'Bid2Build AI Test Website', 'Interactive Button Test') and distinct content blocks to prioritize information. The layout is structured with clear vertical separation between sections. Visual flow is guided by the top navigation bar and the descending hierarchy of headings and subtext. However, the 'Waiting for button click...' text in the button test section is a minor disruption to the visual hierarchy as it's not a section header."
+            },
+            "color_harmony": {
+              "score": 9,
+              "reason": "The dark navigation bar with white text provides strong contrast. The light gray background and white card containers create a clean, balanced look. The buttons and form fields use a consistent neutral color palette (light gray, dark gray, white) with subtle borders, maintaining visual harmony. The color scheme is consistent across both screenshots."
+            },
+            "typography": {
+              "score": 8,
+              "reason": "Headings are large and bold, creating clear visual hierarchy. Body text is legible. Font sizes are consistent within each section. However, the font weight and size for the 'Waiting for button click...' text is inconsistent with the rest of the text, making it visually less prominent. The use of a sans-serif font is appropriate for readability."
+            },
+            "spacing_alignment": {
+              "score": 8,
+              "reason": "Elements are consistently aligned within each section. There are generous margins and padding around sections and cards, creating breathing room. The buttons and form fields are aligned horizontally and vertically within their containers. The only minor issue is the inconsistent vertical spacing between the 'Registration Form Test' section and the top of the page."
+            },
+            "responsive_consistency": {
+              "score": 8,
+              "reason": "The mobile version maintains the same layout structure as the desktop version, with sections stacked vertically. The text is readable on mobile. The 'Working Button', 'Broken Button', and 'Disabled Button' are still visible and functional. However, the mobile version appears to have slightly less padding and margin, which could be improved for better readability on smaller screens. There is no obvious clipping or overlapping."
+            },
+            "strengths": [
+              "Clear visual hierarchy with distinct section headers and content blocks",
+              "Consistent and harmonious color palette with strong contrast",
+              "Well-aligned elements and generous spacing for readability"
+            ],
+            "improvements": [
+              "Increase vertical spacing between sections for better separation on mobile",
+              "Ensure consistent font weight and size for all text elements",
+              "Improve padding and margin on mobile for better readability"
+            ],
+            "total_score": 41,
+            "maximum_score": 50,
+            "average_score": 8.2,
+            "status": "success"
+          }
+        },
+        "ai_judge": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "runs": [
+              {
+                "run": 1,
+                "status": "success",
+                "understanding_feasibility": 0,
+                "ui_look": 0,
+                "innovation": 0,
+                "reasoning": {
+                  "understanding_feasibility": "No documentation or technical details provided to assess feasibility.",
+                  "ui_look": "No UI or visual assets submitted to evaluate design polish.",
+                  "innovation": "No novel ideas or creative solutions described to justify innovation points."
+                }
+              },
+              {
+                "run": 2,
+                "status": "success",
+                "understanding_feasibility": 0,
+                "ui_look": 0,
+                "innovation": 0,
+                "reasoning": {
+                  "understanding_feasibility": "No documentation or technical details provided to assess feasibility.",
+                  "ui_look": "No UI or visual assets submitted to evaluate design polish.",
+                  "innovation": "No novel ideas or creative solutions described to justify innovation points."
+                }
+              },
+              {
+                "run": 3,
+                "status": "success",
+                "understanding_feasibility": 0,
+                "ui_look": 0,
+                "innovation": 0,
+                "reasoning": {
+                  "understanding_feasibility": "No documentation or technical details provided to assess feasibility.",
+                  "ui_look": "No UI or visual assets submitted to evaluate design polish.",
+                  "innovation": "No novel ideas or creative solutions described to justify innovation points."
+                }
+              }
+            ],
+            "medians": {
+              "understanding_feasibility": 0.0,
+              "ui_look": 0.0,
+              "innovation": 0.0
+            }
+          }
+        },
+        "security": {
+          "status": "unavailable",
+          "reason": "Repository source path not available from repo_analysis stage.",
+          "result": {
+            "security_score_40": 40.0
+          }
+        },
+        "plagiarism": {
+          "status": "unavailable",
+          "flagged": false,
+          "threshold": null
+        }
+      },
+      "overall_status": "partial",
+      "scores": {
+        "status": "success",
+        "app_score": {
+          "status": "success",
+          "level": "easy",
+          "total_app_score": 17.39,
+          "maximum_app_score": 100,
+          "breakdown": {
+            "design_approach": {
+              "score": 13.39,
+              "max_marks": 25.0,
+              "weighted_percentage": 53.55,
+              "components": {
+                "understanding_0_10": 0.0,
+                "ui_0_10": 8.2,
+                "lighthouse_avg_0_100": 96.5
+              }
+            },
+            "functionality": {
+              "score": 0.0,
+              "max_marks": 40.0,
+              "tests_passed": 0,
+              "total_tests": 5
+            },
+            "topic_specific": {
+              "score": 0.0,
+              "max_marks": 15.0,
+              "features_found": 0,
+              "total_features": 5
+            },
+            "innovation": {
+              "score": 0.0,
+              "max_marks": 10.0,
+              "ai_innovation_0_10": 0.0,
+              "dolos_copy_flagged": false
+            },
+            "code_readme": {
+              "score": 4.0,
+              "max_marks": 10.0,
+              "raw_total_100": 40.0,
+              "components": {
+                "readme_sections": 0.0,
+                "project_structure": 0.0,
+                "security": 40.0
+              }
+            }
+          }
+        },
+        "final_score": {
+          "status": "success",
+          "best_app_score": 17.39,
+          "unspent_points": 10,
+          "unspent_bonus": 2,
+          "penalty": 0.0,
+          "final_score": 19.39
+        },
+        "evidence": {
+          "ui_score_source": "visual_evaluator",
+          "ui": [
+            "visual_ui_score: 41/50 visual score \u2192 8.2/10"
+          ],
+          "lighthouse": [
+            "lighthouse_accessibility: 97.0",
+            "lighthouse_best_practices: 96.0"
+          ],
+          "understanding": [
+            "understanding_feasibility_median: 0.0"
+          ],
+          "innovation": [
+            "innovation_median: 0.0"
+          ],
+          "features": [
+            "features_found: 0"
+          ],
+          "functionality": [
+            "tests_passed: value is None (used default 0)",
+            "total_tests: value is None (used default 5)",
+            "functionality: derived from features_found=0"
+          ],
+          "readme": [
+            "readme_evaluation: not available \u2014 using 0/40"
+          ],
+          "project_structure": [
+            "project_structure: 0 detected files, 0 errors \u2192 0.0/20"
+          ],
+          "security": [
+            "security_score_40: 40.0"
+          ]
+        },
+        "inputs": {
+          "level": "easy",
+          "understanding_score": 0.0,
+          "ui_score": 8.2,
+          "lighthouse_accessibility": 97.0,
+          "lighthouse_best_practices": 96.0,
+          "ai_innovation_score": 0.0,
+          "features_found": 0,
+          "tests_passed": 0,
+          "total_tests": 5,
+          "readme_sections_score": 0.0,
+          "project_structure_score": 0.0,
+          "security_score": 40.0,
+          "dolos_copy_flagged": false,
+          "unspent_points": 10,
+          "penalty": 0.0
+        }
+      },
+      "completed_at": "2026-11-27T15:52:58.441631+00:00"
+    },
+    {
+      "eval_id": "TEAM002_lost_and_found",
+      "submission": {
+        "team_id": "TEAM002",
+        "level": "hard",
+        "problem_id": "lost_and_found",
+        "repo_url": "https://github.com/octocat/Spoon-Knife",
+        "site_url": "http://127.0.0.1:8000/index.html",
+        "submitted_at": "2026-12-01T09:15:00Z",
+        "unspent_points": 0
+      },
+      "input_key": "{\"level\": \"hard\", \"problem_id\": \"lost_and_found\", \"repo_url\": \"https://github.com/octocat/Spoon-Knife\", \"site_url\": \"http://127.0.0.1:8000/index.html\"}",
+      "started_at": "2026-11-27T15:52:58.455256+00:00",
+      "stages": {
+        "repo_analysis": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "repository_url": "https://github.com/octocat/Spoon-Knife",
+            "local_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\workspace\\downloaded_submissions\\octocat_Spoon-Knife\\source",
+            "source_analysis": {
+              "project_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\workspace\\downloaded_submissions\\octocat_Spoon-Knife\\source",
+              "detected_files": [
+                "README.md"
+              ],
+              "technologies": [],
+              "dependencies": [],
+              "scripts": [],
+              "errors": [],
+              "readme_preview": "### Well hello there!\n\nThis repository is meant to provide an example for *forking* a repository on GitHub.\n\nCreating a *fork* is producing a personal copy of someone else's project. Forks act as a sort of bridge between the original repository and your personal copy. You can submit *Pull Requests* to help make other people's projects better by offering your changes up to the original project. Forking is at the core of social coding at GitHub.\n\nAfter forking this repository, you can make some changes to the project, and submit [a Pull Request](https://github.com/octocat/Spoon-Knife/pulls) as practice.\n\nFor some more information on how to fork a repository, [check out our guide, \"Forking Projects\"\"](http://guides.github.com/overviews/forking/). Thanks! :sparkling_heart:\n"
+            },
+            "code_inspection": {
+              "status": "success",
+              "project_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\workspace\\downloaded_submissions\\octocat_Spoon-Knife\\source",
+              "files_inspected": [
+                "index.html",
+                "styles.css"
+              ],
+              "files_skipped": [],
+              "total_files_inspected": 2,
+              "source_code": [
+                {
+                  "file": "index.html",
+                  "content": "<!DOCTYPE html>\n\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n  <title>Spoon-Knife</title>\n  <LINK href=\"styles.css\" rel=\"stylesheet\" type=\"text/css\">\n</head>\n\n<body>\n\n<img src=\"forkit.gif\" id=\"octocat\" alt=\"\" />\n\n<!-- Feel free to change this text here -->\n<p>\n  Fork me? Fork you, @octocat!\n</p>\n\n</body>\n</html>\n",
+                  "truncated": false
+                },
+                {
+                  "file": "styles.css",
+                  "content": "* {\n  margin:0px;\n  padding:0px;\n}\n\n#octocat {\n  display: block;\n  width:384px;\n  margin: 50px auto;\n}\n\np {\n  display: block;\n  width: 400px;\n  margin: 50px auto;\n  font: 30px Monaco,\"Courier New\",\"DejaVu Sans Mono\",\"Bitstream Vera Sans Mono\",monospace;\n}\n",
+                  "truncated": false
+                }
+              ],
+              "errors": [],
+              "total_characters_read": 611
+            },
+            "readme_evaluation": {
+              "problem_understanding": {
+                "score": 5,
+                "reason": "The README explains the concept of forking repositories but does not clearly articulate a specific problem the project is solving or the user\u2019s pain point. It describes a general GitHub feature rather than a focused problem.",
+                "evidence": "The README describes forking as a 'bridge between the original repository and your personal copy' and mentions Pull Requests, but does not frame a specific problem or user need."
+              },
+              "solution_clarity": {
+                "score": 6,
+                "reason": "The solution is described as 'forking a repository' and making changes to submit a Pull Request \u2014 which is technically clear, but the README does not explain how this solves the problem or why it\u2019s useful in context. It\u2019s a basic tutorial, not a solution to a complex problem.",
+                "evidence": "The README mentions 'you can make some changes to the project, and submit a Pull Request as practice' \u2014 which is a clear instruction, but lacks context for why this is valuable or how it addresses a problem."
+              },
+              "feature_specificity": {
+                "score": 3,
+                "reason": "The README does not describe any specific features or functionalities beyond the general concept of forking and submitting PRs. There is no mention of unique features, modules, or capabilities beyond the GitHub workflow.",
+                "evidence": "No features are listed or described beyond the basic GitHub actions. The README is purely instructional, not feature-focused."
+              },
+              "technical_feasibility": {
+                "score": 10,
+                "reason": "Forking repositories and submitting Pull Requests are well-established, technically feasible GitHub workflows. The README accurately describes these actions without any technical impossibilities or unsupported claims.",
+                "evidence": "The README references GitHub\u2019s official documentation and describes standard GitHub actions, which are technically feasible and widely understood."
+              },
+              "innovation": {
+                "score": 1,
+                "reason": "There is no original or distinctive idea presented. The README describes a standard GitHub feature with no novel approach, design, or unique contribution. It is a generic tutorial.",
+                "evidence": "The README does not introduce any new concept, tool, or method \u2014 it simply explains how to fork a repository, which is a standard GitHub practice."
+              },
+              "missing_information": [
+                "No problem statement or user need is clearly articulated.",
+                "No features or capabilities are described beyond the basic GitHub workflow.",
+                "No implementation status or technical architecture is mentioned.",
+                "No indication of the project\u2019s purpose beyond being an example for forking.",
+                "No mention of target audience or intended use case beyond practice."
+              ],
+              "overall_summary": "The README is a generic tutorial for forking a GitHub repository and submitting a Pull Request. It lacks problem context, feature detail, and innovation. It is technically feasible but does not demonstrate any meaningful project or solution beyond a basic GitHub workflow. The content is instructional but not project-focused.",
+              "status": "success",
+              "source_file": "README"
+            }
+          }
+        },
+        "website": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "url": "http://127.0.0.1:8000/index.html",
+            "desktop": {
+              "page_loaded": true,
+              "http_response": 200,
+              "page_title": "Bid2Build AI - Test Website",
+              "content_length": 263,
+              "load_time_ms": 215
+            },
+            "mobile": {
+              "page_loaded": true,
+              "http_response": 200,
+              "load_time_ms": 106,
+              "content_length": 263,
+              "horizontal_overflow": false,
+              "document_width": 390,
+              "viewport_width": 390
+            },
+            "javascript_errors": [],
+            "screenshots": {
+              "desktop": "C:\\Users\\HP\\Desktop\\bid2build-ai\\reports\\screenshots\\TEAM002_lost_and_found\\desktop.png",
+              "mobile": "C:\\Users\\HP\\Desktop\\bid2build-ai\\reports\\screenshots\\TEAM002_lost_and_found\\mobile.png"
+            },
+            "interactions": {
+              "status": "success",
+              "link_count": 3,
+              "internal_link_count": 2,
+              "external_link_count": 1,
+              "button_count": 4,
+              "usable_button_count": 3,
+              "form_count": 1,
+              "valid_form_count": 0,
+              "links": [
+                {
+                  "text": "Home",
+                  "href": "#home",
+                  "target": null
+                },
+                {
+                  "text": "Features",
+                  "href": "#features",
+                  "target": null
+                },
+                {
+                  "text": "External Link",
+                  "href": "https://example.com",
+                  "target": "_blank"
+                }
+              ],
+              "buttons": [
+                {
+                  "text": "Working Button",
+                  "type": "button",
+                  "disabled": false,
+                  "visible": true
+                },
+                {
+                  "text": "Broken Button",
+                  "type": "button",
+                  "disabled": false,
+                  "visible": true
+                },
+                {
+                  "text": "Disabled Button",
+                  "type": "button",
+                  "disabled": true,
+                  "visible": true
+                },
+                {
+                  "text": "Register",
+                  "type": "submit",
+                  "disabled": false,
+                  "visible": true
+                }
+              ],
+              "forms": [
+                {
+                  "action": "",
+                  "method": "GET",
+                  "fields": [
+                    {
+                      "name": "name",
+                      "type": "text",
+                      "required": true,
+                      "disabled": false
+                    },
+                    {
+                      "name": "email",
+                      "type": "email",
+                      "required": true,
+                      "disabled": false
+                    },
+                    {
+                      "name": "",
+                      "type": "submit",
+                      "required": null,
+                      "disabled": false
+                    }
+                  ],
+                  "valid": false
+                }
+              ],
+              "note": "Readiness inspection only. No buttons clicked and no forms submitted."
+            },
+            "interaction_tests": {
+              "status": "skipped",
+              "reason": "Not the approved local demo website."
+            },
+            "tests": {
+              "desktop_loaded": true,
+              "mobile_loaded": true,
+              "mobile_horizontal_overflow": false,
+              "javascript_error_count": 0
+            }
+          }
+        },
+        "ui": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "dimensions_passed": 5,
+            "total_dimensions": 5,
+            "checks": {
+              "typography": {
+                "font_family": "Arial, sans-serif",
+                "font_size_px": 16,
+                "line_height": "normal",
+                "heading_tags_present": [
+                  "h1",
+                  "h2"
+                ],
+                "readable_font_size": true,
+                "heading_hierarchy": true,
+                "passed": true
+              },
+              "color_contrast": {
+                "background_color": "rgb(243, 244, 246)",
+                "text_color": "rgb(34, 34, 34)",
+                "contrast_ratio": 14.46,
+                "wcag_aa_passed": true,
+                "note": "WCAG AA compliant",
+                "passed": true
+              },
+              "responsive": {
+                "viewport_meta": "width=device-width, initial-scale=1.0",
+                "horizontal_overflow": false,
+                "has_media_queries": false,
+                "passed": true
+              },
+              "navigation": {
+                "nav_elements": 1,
+                "total_images": 0,
+                "images_with_alt": 0,
+                "unlabeled_interactive_elements": 0,
+                "has_skip_link": false,
+                "all_images_have_alt": true,
+                "passed": true
+              },
+              "consistency": {
+                "uses_bootstrap": false,
+                "uses_tailwind": false,
+                "uses_bulma": false,
+                "uses_foundation": false,
+                "uses_css_framework": false,
+                "distinct_font_families": 2,
+                "consistent_typography": true,
+                "passed": true
+              }
+            }
+          }
+        },
+        "lighthouse": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "url": "http://127.0.0.1:8000/index.html",
+            "fetch_time": "2026-11-27T15:55:13.378Z",
+            "lighthouse_version": "13.6.0",
+            "scores": {
+              "performance": 81,
+              "accessibility": 97,
+              "best_practices": 96,
+              "seo": 90
+            },
+            "failed_audits": [
+              {
+                "id": "errors-in-console",
+                "title": "Browser errors were logged to the console",
+                "score": 0,
+                "display_value": ""
+              },
+              {
+                "id": "landmark-one-main",
+                "title": "Document does not have a main landmark.",
+                "score": 0,
+                "display_value": ""
+              },
+              {
+                "id": "meta-description",
+                "title": "Document does not have a meta description",
+                "score": 0,
+                "display_value": ""
+              },
+              {
+                "id": "max-potential-fid",
+                "title": "Max Potential First Input Delay",
+                "score": 7,
+                "display_value": "530\u00a0ms"
+              },
+              {
+                "id": "total-blocking-time",
+                "title": "Total Blocking Time",
+                "score": 37,
+                "display_value": "790\u00a0ms"
+              },
+              {
+                "id": "document-latency-insight",
+                "title": "Document request latency",
+                "score": 50,
+                "display_value": "Est savings of 2\u00a0KiB"
+              }
+            ]
+          }
+        },
+        "topic": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "topic": "Lost and Found Management System",
+            "maximum_marks": 15,
+            "total_features": 5,
+            "features_found": 0,
+            "features_missing": 5,
+            "topic_score": 0.0,
+            "feature_results": [
+              {
+                "feature_id": "report_lost",
+                "feature_name": "Report Lost Item",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Lost item reporting form is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "report_found",
+                "feature_name": "Report Found Item",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Found item reporting form is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "browse_items",
+                "feature_name": "Browse Listings",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Item listings are visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "search_filter",
+                "feature_name": "Search and Filter Items",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 2,
+                "evidence": [
+                  {
+                    "name": "Search input is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  },
+                  {
+                    "name": "Category filter is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "item_details",
+                "feature_name": "View Item Details",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Item details section is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "visual": {
+          "status": "success",
+          "result": {
+            "visual_hierarchy": {
+              "score": 8,
+              "reason": "The site uses clear section headers (e.g., 'Bid2Build AI Test Website', 'Interactive Button Test') and distinct content blocks to prioritize information. The layout is structured with clear vertical separation between sections. Visual flow is guided by the top navigation bar and the descending hierarchy of headings and subtext. However, the 'Waiting for button click...' text in the button test section is a minor disruption to the visual hierarchy as it's not a section header."
+            },
+            "color_harmony": {
+              "score": 9,
+              "reason": "The dark navigation bar with white text provides strong contrast. The light gray background and white card containers create a clean, balanced look. The buttons and form fields use a consistent neutral color palette (light gray, dark gray, white) with subtle borders, maintaining visual harmony. The color scheme is consistent across both screenshots."
+            },
+            "typography": {
+              "score": 8,
+              "reason": "Headings are large and bold, creating clear visual hierarchy. Body text is legible. Font sizes are consistent within each section. However, the font weight and size for the 'Waiting for button click...' text is inconsistent with the rest of the text, making it visually less prominent. The use of a sans-serif font is appropriate for readability."
+            },
+            "spacing_alignment": {
+              "score": 8,
+              "reason": "Elements are consistently aligned within each section. There are generous margins and padding around sections and cards, creating breathing room. The buttons and form fields are aligned horizontally and vertically within their containers. The only minor issue is the inconsistent vertical spacing between the 'Registration Form Test' section and the top of the page."
+            },
+            "responsive_consistency": {
+              "score": 8,
+              "reason": "The mobile version maintains the same layout structure as the desktop version, with sections stacked vertically. The text is readable on mobile. The 'Working Button', 'Broken Button', and 'Disabled Button' are still visible and functional. However, the mobile version appears to have slightly less padding and margin, which could be improved for better readability on smaller screens. There is no obvious clipping or overlapping."
+            },
+            "strengths": [
+              "Clear visual hierarchy with distinct section headers and content blocks",
+              "Consistent and harmonious color palette with strong contrast",
+              "Well-aligned elements and generous spacing for readability"
+            ],
+            "improvements": [
+              "Increase vertical spacing between sections for better separation on mobile",
+              "Ensure consistent font weight and size for all text elements",
+              "Improve padding and margin on mobile for better readability"
+            ],
+            "total_score": 41,
+            "maximum_score": 50,
+            "average_score": 8.2,
+            "status": "success"
+          }
+        },
+        "ai_judge": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "runs": [
+              {
+                "run": 1,
+                "status": "success",
+                "understanding_feasibility": 2,
+                "ui_look": 0,
+                "innovation": 0,
+                "reasoning": {
+                  "understanding_feasibility": "The README lacks problem context and feature detail, indicating minimal technical or conceptual substance.",
+                  "ui_look": "No UI or visual design elements are described or present, so aesthetic polish cannot be assessed.",
+                  "innovation": "No original or creative solution is described; the submission appears to be a generic GitHub tutorial with no meaningful project."
+                }
+              },
+              {
+                "run": 2,
+                "status": "success",
+                "understanding_feasibility": 2,
+                "ui_look": 0,
+                "innovation": 0,
+                "reasoning": {
+                  "understanding_feasibility": "The README lacks problem context and meaningful feature detail, indicating minimal project substance.",
+                  "ui_look": "No UI or visual design elements are described or present, so aesthetic polish cannot be assessed.",
+                  "innovation": "No original or creative solution is described; the submission appears to be a generic GitHub tutorial with no novel ideas."
+                }
+              },
+              {
+                "run": 3,
+                "status": "success",
+                "understanding_feasibility": 2,
+                "ui_look": 0,
+                "innovation": 0,
+                "reasoning": {
+                  "understanding_feasibility": "The README lacks problem context and meaningful feature detail, indicating minimal project substance.",
+                  "ui_look": "No UI or visual design elements are described or present, so aesthetic polish cannot be assessed.",
+                  "innovation": "No original or creative solution is described; the submission appears to be a generic GitHub tutorial with no novel ideas."
+                }
+              }
+            ],
+            "medians": {
+              "understanding_feasibility": 2.0,
+              "ui_look": 0.0,
+              "innovation": 0.0
+            }
+          }
+        },
+        "security": {
+          "status": "unavailable",
+          "reason": "Repository source path not available from repo_analysis stage.",
+          "result": {
+            "security_score_40": 40.0
+          }
+        },
+        "plagiarism": {
+          "status": "unavailable",
+          "flagged": false,
+          "threshold": null
+        }
+      },
+      "overall_status": "partial",
+      "scores": {
+        "status": "success",
+        "app_score": {
+          "status": "success",
+          "level": "hard",
+          "total_app_score": 12.43,
+          "maximum_app_score": 100,
+          "breakdown": {
+            "design_approach": {
+              "score": 9.23,
+              "max_marks": 15.0,
+              "weighted_percentage": 61.55,
+              "components": {
+                "understanding_0_10": 2.0,
+                "ui_0_10": 8.2,
+                "lighthouse_avg_0_100": 96.5
+              }
+            },
+            "functionality": {
+              "score": 0.0,
+              "max_marks": 60.0,
+              "tests_passed": 0,
+              "total_tests": 5
+            },
+            "topic_specific": {
+              "score": 0.0,
+              "max_marks": 10.0,
+              "features_found": 0,
+              "total_features": 5
+            },
+            "innovation": {
+              "score": 0.0,
+              "max_marks": 10.0,
+              "ai_innovation_0_10": 0.0,
+              "dolos_copy_flagged": false
+            },
+            "code_readme": {
+              "score": 3.2,
+              "max_marks": 5.0,
+              "raw_total_100": 64.0,
+              "components": {
+                "readme_sections": 20.0,
+                "project_structure": 4.0,
+                "security": 40.0
+              }
+            }
+          }
+        },
+        "final_score": {
+          "status": "success",
+          "best_app_score": 12.43,
+          "unspent_points": 0,
+          "unspent_bonus": 0,
+          "penalty": 0.0,
+          "final_score": 12.43
+        },
+        "evidence": {
+          "ui_score_source": "visual_evaluator",
+          "ui": [
+            "visual_ui_score: 41/50 visual score \u2192 8.2/10"
+          ],
+          "lighthouse": [
+            "lighthouse_accessibility: 97.0",
+            "lighthouse_best_practices: 96.0"
+          ],
+          "understanding": [
+            "understanding_feasibility_median: 2.0"
+          ],
+          "innovation": [
+            "innovation_median: 0.0"
+          ],
+          "features": [
+            "features_found: 0"
+          ],
+          "functionality": [
+            "tests_passed: value is None (used default 0)",
+            "total_tests: value is None (used default 5)",
+            "functionality: derived from features_found=0"
+          ],
+          "readme": [
+            "readme_score: avg dim score=5.0/10 \u2192 20.0/40"
+          ],
+          "project_structure": [
+            "project_structure: 1 detected files, 0 errors \u2192 4.0/20"
+          ],
+          "security": [
+            "security_score_40: 40.0"
+          ]
+        },
+        "inputs": {
+          "level": "hard",
+          "understanding_score": 2.0,
+          "ui_score": 8.2,
+          "lighthouse_accessibility": 97.0,
+          "lighthouse_best_practices": 96.0,
+          "ai_innovation_score": 0.0,
+          "features_found": 0,
+          "tests_passed": 0,
+          "total_tests": 5,
+          "readme_sections_score": 20.0,
+          "project_structure_score": 4.0,
+          "security_score": 40.0,
+          "dolos_copy_flagged": false,
+          "unspent_points": 0,
+          "penalty": 0.0
+        }
+      },
+      "completed_at": "2026-11-27T16:00:11.005605+00:00"
+    },
+    {
+      "eval_id": "TEAM003_lost_and_found",
+      "submission": {
+        "team_id": "TEAM003",
+        "level": "easy",
+        "problem_id": "lost_and_found",
+        "repo_url": "https://github.com/octocat/Hello-World",
+        "site_url": "http://127.0.0.1:8000/index.html",
+        "submitted_at": "2026-12-01T09:30:00Z",
+        "unspent_points": 5
+      },
+      "input_key": "{\"level\": \"easy\", \"problem_id\": \"lost_and_found\", \"repo_url\": \"https://github.com/octocat/Hello-World\", \"site_url\": \"http://127.0.0.1:8000/index.html\"}",
+      "started_at": "2026-11-27T16:00:11.024245+00:00",
+      "stages": {
+        "repo_analysis": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "repository_url": "https://github.com/octocat/Hello-World",
+            "local_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\workspace\\downloaded_submissions\\octocat_Hello-World\\source",
+            "source_analysis": {
+              "project_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\workspace\\downloaded_submissions\\octocat_Hello-World\\source",
+              "detected_files": [],
+              "technologies": [],
+              "dependencies": [],
+              "scripts": [],
+              "errors": []
+            },
+            "code_inspection": {
+              "status": "success",
+              "project_path": "C:\\Users\\HP\\Desktop\\bid2build-ai\\workspace\\downloaded_submissions\\octocat_Hello-World\\source",
+              "files_inspected": [],
+              "files_skipped": [],
+              "total_files_inspected": 0,
+              "source_code": [],
+              "errors": [],
+              "total_characters_read": 0
+            },
+            "readme_evaluation": {
+              "status": "error",
+              "message": "README file not found."
+            }
+          }
+        },
+        "website": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "url": "http://127.0.0.1:8000/index.html",
+            "desktop": {
+              "page_loaded": true,
+              "http_response": 200,
+              "page_title": "Bid2Build AI - Test Website",
+              "content_length": 263,
+              "load_time_ms": 170
+            },
+            "mobile": {
+              "page_loaded": true,
+              "http_response": 200,
+              "load_time_ms": 88,
+              "content_length": 263,
+              "horizontal_overflow": false,
+              "document_width": 390,
+              "viewport_width": 390
+            },
+            "javascript_errors": [],
+            "screenshots": {
+              "desktop": "C:\\Users\\HP\\Desktop\\bid2build-ai\\reports\\screenshots\\TEAM003_lost_and_found\\desktop.png",
+              "mobile": "C:\\Users\\HP\\Desktop\\bid2build-ai\\reports\\screenshots\\TEAM003_lost_and_found\\mobile.png"
+            },
+            "interactions": {
+              "status": "success",
+              "link_count": 3,
+              "internal_link_count": 2,
+              "external_link_count": 1,
+              "button_count": 4,
+              "usable_button_count": 3,
+              "form_count": 1,
+              "valid_form_count": 0,
+              "links": [
+                {
+                  "text": "Home",
+                  "href": "#home",
+                  "target": null
+                },
+                {
+                  "text": "Features",
+                  "href": "#features",
+                  "target": null
+                },
+                {
+                  "text": "External Link",
+                  "href": "https://example.com",
+                  "target": "_blank"
+                }
+              ],
+              "buttons": [
+                {
+                  "text": "Working Button",
+                  "type": "button",
+                  "disabled": false,
+                  "visible": true
+                },
+                {
+                  "text": "Broken Button",
+                  "type": "button",
+                  "disabled": false,
+                  "visible": true
+                },
+                {
+                  "text": "Disabled Button",
+                  "type": "button",
+                  "disabled": true,
+                  "visible": true
+                },
+                {
+                  "text": "Register",
+                  "type": "submit",
+                  "disabled": false,
+                  "visible": true
+                }
+              ],
+              "forms": [
+                {
+                  "action": "",
+                  "method": "GET",
+                  "fields": [
+                    {
+                      "name": "name",
+                      "type": "text",
+                      "required": true,
+                      "disabled": false
+                    },
+                    {
+                      "name": "email",
+                      "type": "email",
+                      "required": true,
+                      "disabled": false
+                    },
+                    {
+                      "name": "",
+                      "type": "submit",
+                      "required": null,
+                      "disabled": false
+                    }
+                  ],
+                  "valid": false
+                }
+              ],
+              "note": "Readiness inspection only. No buttons clicked and no forms submitted."
+            },
+            "interaction_tests": {
+              "status": "skipped",
+              "reason": "Not the approved local demo website."
+            },
+            "tests": {
+              "desktop_loaded": true,
+              "mobile_loaded": true,
+              "mobile_horizontal_overflow": false,
+              "javascript_error_count": 0
+            }
+          }
+        },
+        "ui": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "dimensions_passed": 5,
+            "total_dimensions": 5,
+            "checks": {
+              "typography": {
+                "font_family": "Arial, sans-serif",
+                "font_size_px": 16,
+                "line_height": "normal",
+                "heading_tags_present": [
+                  "h1",
+                  "h2"
+                ],
+                "readable_font_size": true,
+                "heading_hierarchy": true,
+                "passed": true
+              },
+              "color_contrast": {
+                "background_color": "rgb(243, 244, 246)",
+                "text_color": "rgb(34, 34, 34)",
+                "contrast_ratio": 14.46,
+                "wcag_aa_passed": true,
+                "note": "WCAG AA compliant",
+                "passed": true
+              },
+              "responsive": {
+                "viewport_meta": "width=device-width, initial-scale=1.0",
+                "horizontal_overflow": false,
+                "has_media_queries": false,
+                "passed": true
+              },
+              "navigation": {
+                "nav_elements": 1,
+                "total_images": 0,
+                "images_with_alt": 0,
+                "unlabeled_interactive_elements": 0,
+                "has_skip_link": false,
+                "all_images_have_alt": true,
+                "passed": true
+              },
+              "consistency": {
+                "uses_bootstrap": false,
+                "uses_tailwind": false,
+                "uses_bulma": false,
+                "uses_foundation": false,
+                "uses_css_framework": false,
+                "distinct_font_families": 2,
+                "consistent_typography": true,
+                "passed": true
+              }
+            }
+          }
+        },
+        "lighthouse": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "url": "http://127.0.0.1:8000/index.html",
+            "fetch_time": "2026-11-27T16:00:23.472Z",
+            "lighthouse_version": "13.6.0",
+            "scores": {
+              "performance": 99,
+              "accessibility": 97,
+              "best_practices": 96,
+              "seo": 90
+            },
+            "failed_audits": [
+              {
+                "id": "errors-in-console",
+                "title": "Browser errors were logged to the console",
+                "score": 0,
+                "display_value": ""
+              },
+              {
+                "id": "landmark-one-main",
+                "title": "Document does not have a main landmark.",
+                "score": 0,
+                "display_value": ""
+              },
+              {
+                "id": "meta-description",
+                "title": "Document does not have a meta description",
+                "score": 0,
+                "display_value": ""
+              },
+              {
+                "id": "document-latency-insight",
+                "title": "Document request latency",
+                "score": 50,
+                "display_value": "Est savings of 2\u00a0KiB"
+              },
+              {
+                "id": "max-potential-fid",
+                "title": "Max Potential First Input Delay",
+                "score": 87,
+                "display_value": "140\u00a0ms"
+              }
+            ]
+          }
+        },
+        "topic": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "topic": "Lost and Found Management System",
+            "maximum_marks": 15,
+            "total_features": 5,
+            "features_found": 0,
+            "features_missing": 5,
+            "topic_score": 0.0,
+            "feature_results": [
+              {
+                "feature_id": "report_lost",
+                "feature_name": "Report Lost Item",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Lost item reporting form is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "report_found",
+                "feature_name": "Report Found Item",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Found item reporting form is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "browse_items",
+                "feature_name": "Browse Listings",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Item listings are visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "search_filter",
+                "feature_name": "Search and Filter Items",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 2,
+                "evidence": [
+                  {
+                    "name": "Search input is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  },
+                  {
+                    "name": "Category filter is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              },
+              {
+                "feature_id": "item_details",
+                "feature_name": "View Item Details",
+                "found": false,
+                "tests_passed": 0,
+                "tests_failed": 1,
+                "evidence": [
+                  {
+                    "name": "Item details section is visible",
+                    "action": "expect_visible",
+                    "passed": false,
+                    "evidence": {
+                      "visible": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "visual": {
+          "status": "success",
+          "result": {
+            "visual_hierarchy": {
+              "score": 8,
+              "reason": "The site uses clear section headers (e.g., 'Bid2Build AI Test Website', 'Interactive Button Test') and distinct content blocks to prioritize information. The layout is structured with clear vertical separation between sections. Visual flow is guided by the top navigation bar and the descending hierarchy of headings and subtext. However, the 'Waiting for button click...' text in the button test section is a minor disruption to the visual hierarchy as it's not a section header."
+            },
+            "color_harmony": {
+              "score": 9,
+              "reason": "The dark navigation bar with white text provides strong contrast. The light gray background and white card containers create a clean, balanced look. The buttons and form fields use a consistent neutral color palette (light gray, dark gray, white) with subtle borders, maintaining visual harmony. The color scheme is consistent across both screenshots."
+            },
+            "typography": {
+              "score": 8,
+              "reason": "Headings are large and bold, creating clear visual hierarchy. Body text is legible. Font sizes are consistent within each section. However, the font weight and size for the 'Waiting for button click...' text is inconsistent with the rest of the text, making it visually less prominent. The use of a sans-serif font is appropriate for readability."
+            },
+            "spacing_alignment": {
+              "score": 8,
+              "reason": "Elements are consistently aligned within each section. There are generous margins and padding around sections and cards, creating breathing room. The buttons and form fields are aligned horizontally and vertically within their containers. The only minor issue is the inconsistent vertical spacing between the 'Registration Form Test' section and the top of the page."
+            },
+            "responsive_consistency": {
+              "score": 8,
+              "reason": "The mobile version maintains the same layout structure as the desktop version, with sections stacked vertically. The text is readable on mobile. The 'Working Button', 'Broken Button', and 'Disabled Button' are still visible and functional. However, the mobile version appears to have slightly less padding and margin, which could be improved for better readability on smaller screens. There is no obvious clipping or overlapping."
+            },
+            "strengths": [
+              "Clear visual hierarchy with distinct section headers and content blocks",
+              "Consistent and harmonious color palette with strong contrast",
+              "Well-aligned elements and generous spacing for readability"
+            ],
+            "improvements": [
+              "Increase vertical spacing between sections for better separation on mobile",
+              "Ensure consistent font weight and size for all text elements",
+              "Improve padding and margin on mobile for better readability"
+            ],
+            "total_score": 41,
+            "maximum_score": 50,
+            "average_score": 8.2,
+            "status": "success"
+          }
+        },
+        "ai_judge": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "runs": [
+              {
+                "run": 1,
+                "status": "success",
+                "understanding_feasibility": 0,
+                "ui_look": 0,
+                "innovation": 0,
+                "reasoning": {
+                  "understanding_feasibility": "No technical documentation or source code was provided to assess feasibility.",
+                  "ui_look": "No UI assets or visual design were submitted for evaluation.",
+                  "innovation": "No novel ideas or creative solutions were described or demonstrated."
+                }
+              },
+              {
+                "run": 2,
+                "status": "success",
+                "understanding_feasibility": 0,
+                "ui_look": 0,
+                "innovation": 0,
+                "reasoning": {
+                  "understanding_feasibility": "No technical documentation or source code was provided to assess feasibility.",
+                  "ui_look": "No UI assets or visual design were submitted to evaluate aesthetics.",
+                  "innovation": "No novel ideas or creative solutions were described or demonstrated."
+                }
+              },
+              {
+                "run": 3,
+                "status": "success",
+                "understanding_feasibility": 0,
+                "ui_look": 0,
+                "innovation": 0,
+                "reasoning": {
+                  "understanding_feasibility": "No technical documentation or source code was provided to assess feasibility.",
+                  "ui_look": "No UI assets or visual design were submitted to evaluate aesthetics.",
+                  "innovation": "No novel ideas or creative solutions were described or demonstrated."
+                }
+              }
+            ],
+            "medians": {
+              "understanding_feasibility": 0.0,
+              "ui_look": 0.0,
+              "innovation": 0.0
+            }
+          }
+        },
+        "security": {
+          "status": "unavailable",
+          "reason": "Repository source path not available from repo_analysis stage.",
+          "result": {
+            "security_score_40": 40.0
+          }
+        },
+        "plagiarism": {
+          "status": "unavailable",
+          "flagged": false,
+          "threshold": null
+        }
+      },
+      "overall_status": "partial",
+      "scores": {
+        "status": "success",
+        "app_score": {
+          "status": "success",
+          "level": "easy",
+          "total_app_score": 17.39,
+          "maximum_app_score": 100,
+          "breakdown": {
+            "design_approach": {
+              "score": 13.39,
+              "max_marks": 25.0,
+              "weighted_percentage": 53.55,
+              "components": {
+                "understanding_0_10": 0.0,
+                "ui_0_10": 8.2,
+                "lighthouse_avg_0_100": 96.5
+              }
+            },
+            "functionality": {
+              "score": 0.0,
+              "max_marks": 40.0,
+              "tests_passed": 0,
+              "total_tests": 5
+            },
+            "topic_specific": {
+              "score": 0.0,
+              "max_marks": 15.0,
+              "features_found": 0,
+              "total_features": 5
+            },
+            "innovation": {
+              "score": 0.0,
+              "max_marks": 10.0,
+              "ai_innovation_0_10": 0.0,
+              "dolos_copy_flagged": false
+            },
+            "code_readme": {
+              "score": 4.0,
+              "max_marks": 10.0,
+              "raw_total_100": 40.0,
+              "components": {
+                "readme_sections": 0.0,
+                "project_structure": 0.0,
+                "security": 40.0
+              }
+            }
+          }
+        },
+        "final_score": {
+          "status": "success",
+          "best_app_score": 17.39,
+          "unspent_points": 5,
+          "unspent_bonus": 1,
+          "penalty": 0.0,
+          "final_score": 18.39
+        },
+        "evidence": {
+          "ui_score_source": "visual_evaluator",
+          "ui": [
+            "visual_ui_score: 41/50 visual score \u2192 8.2/10"
+          ],
+          "lighthouse": [
+            "lighthouse_accessibility: 97.0",
+            "lighthouse_best_practices: 96.0"
+          ],
+          "understanding": [
+            "understanding_feasibility_median: 0.0"
+          ],
+          "innovation": [
+            "innovation_median: 0.0"
+          ],
+          "features": [
+            "features_found: 0"
+          ],
+          "functionality": [
+            "tests_passed: value is None (used default 0)",
+            "total_tests: value is None (used default 5)",
+            "functionality: derived from features_found=0"
+          ],
+          "readme": [
+            "readme_evaluation: not available \u2014 using 0/40"
+          ],
+          "project_structure": [
+            "project_structure: 0 detected files, 0 errors \u2192 0.0/20"
+          ],
+          "security": [
+            "security_score_40: 40.0"
+          ]
+        },
+        "inputs": {
+          "level": "easy",
+          "understanding_score": 0.0,
+          "ui_score": 8.2,
+          "lighthouse_accessibility": 97.0,
+          "lighthouse_best_practices": 96.0,
+          "ai_innovation_score": 0.0,
+          "features_found": 0,
+          "tests_passed": 0,
+          "total_tests": 5,
+          "readme_sections_score": 0.0,
+          "project_structure_score": 0.0,
+          "security_score": 40.0,
+          "dolos_copy_flagged": false,
+          "unspent_points": 5,
+          "penalty": 0.0
+        }
+      },
+      "completed_at": "2026-11-27T16:04:12.726106+00:00"
+    }
+  ],
+  "invalid_rows": []
+}

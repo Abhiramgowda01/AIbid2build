@@ -1,0 +1,11 @@
+team_id,level,problem_id,repo_url,site_url,submitted_at,unspent_points
+TEAM001,easy,lost_and_found,https://github.com/octocat/Hello-World,http://127.0.0.1:8000/index.html,2026-12-01T09:00:00Z,10
+TEAM002,hard,lost_and_found,https://github.com/octocat/Spoon-Knife,http://127.0.0.1:8000/index.html,2026-12-01T09:15:00Z,0
+TEAM003,easy,lost_and_found,https://github.com/octocat/Hello-World,http://127.0.0.1:8000/index.html,2026-12-01T09:30:00Z,5
+TEAM004,easy,lost_and_found,https://github.com/octocat/Hello-World,http://127.0.0.1:8000/index.html,2026-12-01T10:00:00Z,20
+TEAM005,hard,lost_and_found,https://github.com/octocat/Spoon-Knife,http://127.0.0.1:8000/index.html,2026-12-01T10:15:00Z,0
+BAD_TEAM!!,easy,lost_and_found,https://github.com/octocat/Hello-World,http://127.0.0.1:8000/index.html,2026-12-01T10:30:00Z,5
+TEAM006,unknown,lost_and_found,https://github.com/octocat/Hello-World,http://127.0.0.1:8000/index.html,2026-12-01T10:45:00Z,0
+TEAM007,easy,lost_and_found,not-a-github-url,http://127.0.0.1:8000/index.html,2026-12-01T11:00:00Z,0
+TEAM008,easy,lost_and_found,https://github.com/octocat/Hello-World,no-scheme-url,2026-12-01T11:15:00Z,0
+TEAM001,easy,lost_and_found,https://github.com/octocat/Hello-World,http://127.0.0.1:8000/index.html,2026-12-01T11:30:00Z,10

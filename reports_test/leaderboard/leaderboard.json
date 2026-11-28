@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-11-27T15:42:04.657899+00:00",
+  "ranked": [],
+  "unranked": [
+    {
+      "eval_id": "TEAM001_lost_and_found",
+      "team_id": "TEAM001",
+      "problem_id": "lost_and_found",
+      "level": "easy",
+      "overall_status": "success",
+      "reason": "Scores not available or evaluation incomplete."
+    },
+    {
+      "eval_id": "TEAM002_lost_and_found",
+      "team_id": "TEAM002",
+      "problem_id": "lost_and_found",
+      "level": "hard",
+      "overall_status": "success",
+      "reason": "Scores not available or evaluation incomplete."
+    },
+    {
+      "eval_id": "TEAM003_lost_and_found",
+      "team_id": "TEAM003",
+      "problem_id": "lost_and_found",
+      "level": "easy",
+      "overall_status": "success",
+      "reason": "Scores not available or evaluation incomplete."
+    }
+  ]
+}
